@@ -1,1 +1,1 @@
-Welcome to the LodestoneJS wiki!
+# Hello :)
